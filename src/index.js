@@ -1,9 +1,9 @@
-import { createPolyanetsFromGoal } from "./utils/mapSyncUtils.js";
+import { createMapFromGoal } from "./utils/mapSyncUtils.js";
 
 (async () => {
     try {
-        await createPolyanetsFromGoal();
+        await createMapFromGoal();
     } catch (err) {
-        console.error("POLYanets rebuild failed:", err.message);
+        console.error("Rebuild failed:", err.message);
     }
 })();
